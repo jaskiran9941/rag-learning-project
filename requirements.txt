@@ -1,0 +1,34 @@
+# Core RAG Dependencies
+jupyter
+notebook
+ipykernel
+
+# Document Processing
+pypdf
+python-docx
+
+# Text Processing & NLP
+langchain
+langchain-community
+langchain-openai
+langchain-anthropic
+
+# Embeddings & Vector Stores
+sentence-transformers
+chromadb
+faiss-cpu
+
+# LLM APIs (choose one or both)
+openai
+anthropic
+
+# Utilities
+python-dotenv
+tiktoken
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+plotly
