@@ -9,7 +9,7 @@ This project teaches you RAG through 4 progressive Jupyter notebooks:
 1. **Document Loading & Preprocessing** - Extract and clean text from PDFs
 2. **Text Chunking Strategies** - Split documents for optimal retrieval
 3. **Embeddings & Vector Stores** - Create semantic search capabilities
-4. **Complete RAG Pipeline** - Build an end-to-end Q&A system
+4. **Complete RAG Pipeline** - Build an end-to-end Q&A system 
 
 ## Prerequisites
 
